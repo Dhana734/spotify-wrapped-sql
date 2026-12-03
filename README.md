@@ -76,9 +76,6 @@ The database relationships are represented in the ER diagram below.
 - CS50
 - VS Code
 
-## 🎥 Video Demo
-
-Video overview: **[Add your YouTube link here]**
 
 ## 🙏 Acknowledgements
 
